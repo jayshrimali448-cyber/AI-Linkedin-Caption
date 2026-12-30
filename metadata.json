@@ -1,0 +1,6 @@
+{
+  "name": "AI LinkedIn Caption Studio",
+  "description": "AI LinkedIn Caption Generator microsite by Aspireya Consulting with multilingual captions, hashtags, image analysis, 30-day free trial, Razorpay billing, and admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
